@@ -1,0 +1,68 @@
+{
+    "sonidos":  [
+                    {
+                        "n":  "Lluvia suave",
+                        "u":  "https://enlacesmil-datos.github.io/relax-lluvia-suave.ogg",
+                        "t":  "lluvia",
+                        "autor":  "_lynks",
+                        "fuente":  "https://freesound.org/s/595717/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Lluvia desde casa",
+                        "u":  "https://enlacesmil-datos.github.io/relax-lluvia-casa.ogg",
+                        "t":  "lluvia",
+                        "autor":  "samesamesame",
+                        "fuente":  "https://freesound.org/s/242889/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Tormenta",
+                        "u":  "https://enlacesmil-datos.github.io/relax-tormenta.ogg",
+                        "t":  "tormenta",
+                        "autor":  "Nimlos",
+                        "fuente":  "https://freesound.org/s/423610/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Mar en calma",
+                        "u":  "https://enlacesmil-datos.github.io/relax-mar.ogg",
+                        "t":  "mar",
+                        "autor":  "Nox_Sound",
+                        "fuente":  "https://freesound.org/s/829629/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Chimenea",
+                        "u":  "https://enlacesmil-datos.github.io/relax-chimenea.ogg",
+                        "t":  "fuego",
+                        "autor":  "NickTayloe",
+                        "fuente":  "https://freesound.org/s/813328/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Arroyo",
+                        "u":  "https://enlacesmil-datos.github.io/relax-arroyo.ogg",
+                        "t":  "arroyo",
+                        "autor":  "Nox_Sound",
+                        "fuente":  "https://freesound.org/s/548373/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Pájaros del bosque",
+                        "u":  "https://enlacesmil-datos.github.io/relax-pajaros.ogg",
+                        "t":  "pajaros",
+                        "autor":  "hargissssound",
+                        "fuente":  "https://freesound.org/s/471891/",
+                        "licencia":  "CC0"
+                    },
+                    {
+                        "n":  "Ruido marrón",
+                        "u":  "https://enlacesmil-datos.github.io/relax-ruido-marron.ogg",
+                        "t":  "ruido",
+                        "autor":  "tracyradio",
+                        "fuente":  "https://freesound.org/s/737409/",
+                        "licencia":  "CC0"
+                    }
+                ]
+}
