@@ -4088,294 +4088,2448 @@
                                            {
                                                "n":  "BiG FM",
                                                "u":  "https://streams.bigfm.de/bigfm-deutschland-128-mp3",
-                                               "logo":  "https://graph.facebook.com/RadiobigFM/picture?width=200\u0026height=200"
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-alemania-big-fm.jpg"
+                                           },
+                                           {
+                                               "n":  "SWR3",
+                                               "u":  "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-swr3.jpg"
+                                           },
+                                           {
+                                               "n":  "Bayern 3",
+                                               "u":  "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bayern-3.jpg"
+                                           },
+                                           {
+                                               "n":  "Bayern 1",
+                                               "u":  "https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bayern-1.jpg"
+                                           },
+                                           {
+                                               "n":  "1LIVE",
+                                               "u":  "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-1live.jpg"
+                                           },
+                                           {
+                                               "n":  "WDR 2",
+                                               "u":  "https://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wdr-2.jpg"
+                                           },
+                                           {
+                                               "n":  "WDR 4",
+                                               "u":  "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wdr-4.jpg"
+                                           },
+                                           {
+                                               "n":  "Antenne Bayern",
+                                               "u":  "https://stream.antenne.de/antenne/stream/mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-antenne-bayern.jpg"
+                                           },
+                                           {
+                                               "n":  "Deutschlandfunk",
+                                               "u":  "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-deutschlandfunk.jpg"
+                                           },
+                                           {
+                                               "n":  "Deutschlandfunk Kultur",
+                                               "u":  "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-deutschlandfunk-kultur.jpg"
+                                           },
+                                           {
+                                               "n":  "NDR 2",
+                                               "u":  "https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-ndr-2.jpg"
+                                           },
+                                           {
+                                               "n":  "MangoRadio",
+                                               "u":  "https://mangoradio.stream.laut.fm/mangoradio",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mangoradio.jpg"
+                                           },
+                                           {
+                                               "n":  "Oldie Antenne",
+                                               "u":  "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-oldie-antenne.jpg"
                                            }
                                        ],
                           "Andorra":  [
                                           {
                                               "n":  "Andorra Música",
                                               "u":  "https://livesg.rtva.hiway.media/restreamer/rtva_client/gpu-g-c0-3/restreamer/outgest/e2b4dcb0-7ae3-4335-992a-23ba82e529b3/manifest.m3u8",
-                                              "logo":  "https://graph.facebook.com/rtva.andorra/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-andorra-andorra-musica.jpg"
                                           },
                                           {
                                               "n":  "Flaix FM",
                                               "u":  "https://streaming.giraweb.com/8020/stream/;.mp3",
-                                              "logo":  "https://graph.facebook.com/flaixandorra/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-andorra-flaix-fm.jpg"
                                           },
                                           {
                                               "n":  "Flaixbac",
                                               "u":  "https://streaming.giraweb.com/8010/stream/;.mp3",
-                                              "logo":  "https://graph.facebook.com/flaixbac/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-andorra-flaixbac.jpg"
                                           },
                                           {
                                               "n":  "Ràdio Nacional d\u0027",
                                               "u":  "https://livesg.rtva.hiway.media/restreamer/rtva_client/gpu-f-c0-7/restreamer/outgest/578e48f3-c654-4638-948a-be990c90807b/manifest.m3u8",
-                                              "logo":  "https://graph.facebook.com/rtva.andorra/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-andorra-radio-nacional-d.jpg"
                                           },
                                           {
                                               "n":  "Radio Valira",
                                               "u":  "https://mars.streamerr.co/8022/stream",
-                                              "logo":  "https://graph.facebook.com/radiovalira/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-andorra-radio-valira.jpg"
                                           },
                                           {
                                               "n":  "SER",
                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ANDORRA.mp3",
-                                              "logo":  "https://pbs.twimg.com/profile_images/1573296068359585794/w5ceuwaR_200x200.jpg"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-andorra-ser.jpg"
                                           }
                                       ],
                           "Argentina":  [
                                             {
                                                 "n":  "FM Rock \u0026 Pop",
                                                 "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3",
-                                                "logo":  "https://graph.facebook.com/FmRockandPop/picture?width=200\u0026height=200"
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-argentina-fm-rock-pop.jpg"
                                             },
                                             {
                                                 "n":  "LOS40",
                                                 "u":  "https://frontend.radiohdvivo.com/los40/live?dist=los40-web-live_streaming_play",
-                                                "logo":  "https://graph.facebook.com/los40argentina/picture?width=200\u0026height=200"
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-argentina-los40.jpg"
+                                            },
+                                            {
+                                                "n":  "La 100",
+                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-100.jpg"
+                                            },
+                                            {
+                                                "n":  "Aspen 102.3",
+                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-aspen-102-3.jpg"
+                                            },
+                                            {
+                                                "n":  "Metro 95.1",
+                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-metro-95-1.jpg"
+                                            },
+                                            {
+                                                "n":  "Blue 100.7",
+                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/BLUE_FM_100_7AAC.aac",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-blue-100-7.jpg"
+                                            },
+                                            {
+                                                "n":  "Radio Con Vos",
+                                                "u":  "https://server1.stweb.tv/rcvos/live/playlist.m3u8",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-con-vos.jpg"
+                                            },
+                                            {
+                                                "n":  "La Red AM 910",
+                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC_SC",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-red-am-910.jpg"
+                                            },
+                                            {
+                                                "n":  "Cadena 3 Córdoba",
+                                                "u":  "https://liveradio.mediainbox.net/radio3.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cadena-3-cordoba.jpg"
+                                            },
+                                            {
+                                                "n":  "Radio Rivadavia",
+                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIA.mp3",
+                                                "logo":  ""
                                             }
                                         ],
                           "Bélgica":  [
                                           {
                                               "n":  "Tomorrowland Radio",
                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.m3u8",
-                                              "logo":  "https://graph.facebook.com/tomorrowland/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-belgica-tomorrowland-radio.jpg"
+                                          },
+                                          {
+                                              "n":  "Nostalgie Belgique",
+                                              "u":  "https://stream.rcs.revma.com/5gd04cwptg0uv",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nostalgie-belgique.jpg"
+                                          },
+                                          {
+                                              "n":  "RTBF La Première",
+                                              "u":  "https://radios.rtbf.be/laprem1ere-64.aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtbf-la-premiere.jpg"
+                                          },
+                                          {
+                                              "n":  "RTBF Classic 21",
+                                              "u":  "https://radios.rtbf.be/classic21-128.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtbf-classic-21.jpg"
+                                          },
+                                          {
+                                              "n":  "RTBF Tipik",
+                                              "u":  "https://radio.rtbf.be/tipik/mp3-160/me",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtbf-tipik.jpg"
+                                          },
+                                          {
+                                              "n":  "Qmusic Bélgica",
+                                              "u":  "https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-qmusic-belgica.jpg"
+                                          },
+                                          {
+                                              "n":  "Joe Bélgica",
+                                              "u":  "https://streams.radio.dpgmedia.cloud/redirect/joe_fm/aac",
+                                              "logo":  ""
+                                          },
+                                          {
+                                              "n":  "Studio Brussel",
+                                              "u":  "https://icecast.vrtcdn.be/stubru.aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-studio-brussel.jpg"
+                                          },
+                                          {
+                                              "n":  "MNM",
+                                              "u":  "https://icecast.vrtcdn.be/mnm.aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mnm.jpg"
+                                          },
+                                          {
+                                              "n":  "Fun Radio Bélgica",
+                                              "u":  "https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fun-radio-belgica.jpg"
                                           }
                                       ],
                           "Colombia":  [
                                            {
                                                "n":  "Radioacktiva",
                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVAAAC.aac",
-                                               "logo":  "https://graph.facebook.com/radioacktiva/picture?width=200\u0026height=200"
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-colombia-radioacktiva.jpg"
+                                           },
+                                           {
+                                               "n":  "Olímpica Stereo Bogotá",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-olimpica-stereo-bogota.jpg"
+                                           },
+                                           {
+                                               "n":  "Olímpica Stereo Medellín",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-olimpica-stereo-medellin.jpg"
+                                           },
+                                           {
+                                               "n":  "Los 40 Colombia",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-los-40-colombia.jpg"
+                                           },
+                                           {
+                                               "n":  "Mix 89.9 Medellín",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mix-89-9-medellin.jpg"
+                                           },
+                                           {
+                                               "n":  "La Mega Medellín",
+                                               "u":  "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632cb48f613bac0856b931ab",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-mega-medellin.jpg"
+                                           },
+                                           {
+                                               "n":  "El Sol Medellín",
+                                               "u":  "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632c9d30aa9ace684913b853",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-el-sol-medellin.jpg"
+                                           },
+                                           {
+                                               "n":  "Bésame Medellín",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-besame-medellin.jpg"
+                                           },
+                                           {
+                                               "n":  "Blu Radio",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO_ADP_SC",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-blu-radio.jpg"
                                            }
                                        ],
                           "España (exterior)":  [
                                                     {
                                                         "n":  "Radio Exterior",
                                                         "u":  "https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main.m3u8",
-                                                        "logo":  "https://graph.facebook.com/RadioExterior/picture?width=200\u0026height=200"
+                                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-espana-exterior-radio-exterior.jpg"
                                                     }
                                                 ],
                           "Estados Unidos":  [
                                                  {
                                                      "n":  "CBN Christmas",
                                                      "u":  "https://streams.cbnradio.com/christmas-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/christmas300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-christmas.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Classic Christian",
                                                      "u":  "https://streams.cbnradio.com/Classic-Christian-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/classic300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-classic-christian.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Contemporary",
                                                      "u":  "https://streams.cbnradio.com/contemporary-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/contemporary300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-contemporary.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Cross Country",
                                                      "u":  "https://streams.cbnradio.com/country-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/cross-country300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-cross-country.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Cross Country Christmas",
                                                      "u":  "https://streams.cbnradio.com/country-christmas-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/cross-countrychristmas300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-cross-country-christmas.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Fiesta Hoy",
                                                      "u":  "https://streams.cbnradio.com/fiesta-hoy-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/fiestahoy300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-fiesta-hoy.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Gospel",
                                                      "u":  "https://streams.cbnradio.com/gospel-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/gospel300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-gospel.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN News",
                                                      "u":  "https://streams.cbnradio.com/news-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/news300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-news.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Praise",
                                                      "u":  "https://streams.cbnradio.com/praise-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/praise300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-praise.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Selah",
                                                      "u":  "https://streams.cbnradio.com/instrumental-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/selah300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-selah.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Southern Gospel",
                                                      "u":  "https://streams.cbnradio.com/southern-gospel-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/southern-gospel300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-southern-gospel.jpg"
                                                  },
                                                  {
                                                      "n":  "CBN Superbook",
                                                      "u":  "https://streams.cbnradio.com/superbook-128K",
-                                                     "logo":  "https://www1.cbn.com/sites/all/libraries/radio/img/superbook300x300.jpg"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-cbn-superbook.jpg"
                                                  },
                                                  {
                                                      "n":  "NPR USA",
                                                      "u":  "https://npr-ice.streamguys1.com/live.mp3",
-                                                     "logo":  "https://graph.facebook.com/NPR/picture?width=200\u0026height=200"
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-estados-unidos-npr-usa.jpg"
+                                                 },
+                                                 {
+                                                     "n":  "KEXP",
+                                                     "u":  "https://kexp.streamguys1.com/kexp160.aac",
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kexp.jpg"
+                                                 },
+                                                 {
+                                                     "n":  "Pulse 102.7",
+                                                     "u":  "https://a10.asurahosting.com:7100/radio.mp3",
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-pulse-102-7.jpg"
+                                                 },
+                                                 {
+                                                     "n":  "Miami Beach Radio",
+                                                     "u":  "https://streaming.radiostreamlive.com/miamibeachradio_devices",
+                                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-miami-beach-radio.jpg"
                                                  }
                                              ],
                           "Francia":  [
                                           {
                                               "n":  "Jazz Radio",
                                               "u":  "https://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3",
-                                              "logo":  "https://graph.facebook.com/jazzradio.fr/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-francia-jazz-radio.jpg"
                                           },
                                           {
                                               "n":  "Radio Francia Internacional",
                                               "u":  "https://rfienespagnol64k.ice.infomaniak.ch/rfienespagnol-64.mp3",
-                                              "logo":  "https://graph.facebook.com/rfienespanol/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-francia-radio-francia-internacional.jpg"
                                           },
                                           {
                                               "n":  "Rinse FM",
                                               "u":  "https://radio10.pro-fhi.net/flux-trmqtiat/stream",
-                                              "logo":  "https://graph.facebook.com/rinsefm/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-francia-rinse-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "RTL Francia",
+                                              "u":  "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtl-francia.jpg"
+                                          },
+                                          {
+                                              "n":  "Europe 1",
+                                              "u":  "https://europe1.lmn.fm/europe1.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-europe-1.jpg"
+                                          },
+                                          {
+                                              "n":  "RMC",
+                                              "u":  "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web\u0026aggregator=RMC_audio_web",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rmc.jpg"
+                                          },
+                                          {
+                                              "n":  "France Inter",
+                                              "u":  "https://icecast.radiofrance.fr/franceinter-hifi.aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-france-inter.jpg"
+                                          },
+                                          {
+                                              "n":  "franceinfo",
+                                              "u":  "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-franceinfo.jpg"
+                                          },
+                                          {
+                                              "n":  "Nostalgie",
+                                              "u":  "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie\u0026aw_0_req.userConsentV2=\u0026aw_0_1st.station=",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nostalgie.jpg"
+                                          },
+                                          {
+                                              "n":  "Chérie FM",
+                                              "u":  "https://cdnradio.streamakaci.com/cheriefm1.mp3",
+                                              "logo":  ""
+                                          },
+                                          {
+                                              "n":  "FIP",
+                                              "u":  "https://stream.radiofrance.fr/fip/fip.m3u8",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fip.jpg"
+                                          },
+                                          {
+                                              "n":  "Skyrock Klassics",
+                                              "u":  "https://icecast.skyrock.net/s/klassiks_aac_64k?tvr_name=radiofr\u0026tvr_section1=64aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-skyrock-klassics.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Classique",
+                                              "u":  "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-classique.jpg"
+                                          },
+                                          {
+                                              "n":  "OÜI FM",
+                                              "u":  "https://ouifm.ice.infomaniak.ch/ouifm-high.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-oui-fm.jpg"
                                           }
                                       ],
                           "Gibraltar":  [
                                             {
                                                 "n":  "BFBS",
                                                 "u":  "https://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs7.aac",
-                                                "logo":  "https://graph.facebook.com/BFBSRadio/picture?width=200\u0026height=200"
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-gibraltar-bfbs.jpg"
                                             }
                                         ],
                           "Italia":  [
                                          {
                                              "n":  "Radio",
                                              "u":  "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8",
-                                             "logo":  "https://graph.facebook.com/radioitalia/picture?width=200\u0026height=200"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-italia-radio.jpg"
+                                         },
+                                         {
+                                             "n":  "RTL 102.5",
+                                             "u":  "https://streamingv2.shoutcast.com/rtl-1025",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtl-102-5.jpg"
+                                         },
+                                         {
+                                             "n":  "Radio 105 Italia",
+                                             "u":  "https://icecast.unitedradio.it/Radio105.mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-105-italia.jpg"
+                                         },
+                                         {
+                                             "n":  "Radio Capital Italia",
+                                             "u":  "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-capital-italia.jpg"
+                                         },
+                                         {
+                                             "n":  "Radio Deejay",
+                                             "u":  "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-deejay.jpg"
+                                         },
+                                         {
+                                             "n":  "Virgin Radio Italia",
+                                             "u":  "https://icy.unitedradio.it/Virgin.mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-virgin-radio-italia.jpg"
+                                         },
+                                         {
+                                             "n":  "Radio Freccia",
+                                             "u":  "https://streamingv2.shoutcast.com/radiofreccia",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-freccia.jpg"
+                                         },
+                                         {
+                                             "n":  "m2o",
+                                             "u":  "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-m2o.jpg"
+                                         },
+                                         {
+                                             "n":  "LatteMiele",
+                                             "u":  "https://sr15.inmystream.it:8000/stream",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-lattemiele.jpg"
+                                         },
+                                         {
+                                             "n":  "Radio Monte Carlo Italia",
+                                             "u":  "https://icy.unitedradio.it/RMC.aac",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-monte-carlo-italia.jpg"
+                                         },
+                                         {
+                                             "n":  "Rai Radio 1",
+                                             "u":  "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S16355530/Q4zh3NTu28Rx/icecast",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rai-radio-1.jpg"
                                          }
                                      ],
                           "México":  [
                                          {
                                              "n":  "Alfa 91.3 FM",
                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FM.mp3",
-                                             "logo":  "https://graph.facebook.com/Alfa913mx/picture?width=200\u0026height=200"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-mexico-alfa-91-3-fm.jpg"
                                          },
                                          {
                                              "n":  "Amor FM",
                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSHFMAAC.m3u8",
-                                             "logo":  "https://graph.facebook.com/AMORFM.MX/picture?width=200\u0026height=200"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-mexico-amor-fm.jpg"
                                          },
                                          {
                                              "n":  "EXA FM",
                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA.mp3",
-                                             "logo":  "https://graph.facebook.com/exafm/picture?width=200\u0026height=200"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-mexico-exa-fm.jpg"
                                          },
                                          {
                                              "n":  "Ke Buena FM",
                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENA.mp3",
-                                             "logo":  "https://pbs.twimg.com/profile_images/2079241301732605952/kiq2Blb6_200x200.jpg"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-mexico-ke-buena-fm.jpg"
                                          },
                                          {
-                                             "n":  "LOS40",
+                                             "n":  "LOS40 México",
                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO.mp3",
-                                             "logo":  "https://graph.facebook.com/los40mexico/picture?width=200\u0026height=200"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-mexico-los40.jpg"
+                                         },
+                                         {
+                                             "n":  "Universal 88.1",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-universal-88-1.jpg"
+                                         },
+                                         {
+                                             "n":  "El Fonógrafo",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AM_SC",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-el-fonografo.jpg"
+                                         },
+                                         {
+                                             "n":  "La Mejor Ciudad de México",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-mejor-ciudad-de-mexico.jpg"
+                                         },
+                                         {
+                                             "n":  "La Z 107.3",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-z-107-3.jpg"
+                                         },
+                                         {
+                                             "n":  "Radio UNAM",
+                                             "u":  "https://tv.radiohosting.online:9484/stream",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-unam.jpg"
                                          }
                                      ],
                           "Mónaco":  [
                                          {
                                              "n":  "Radio Montecarlo",
                                              "u":  "https://icy.unitedradio.it/RMC.mp3",
-                                             "logo":  "https://graph.facebook.com/radiomontecarlo/picture?width=200\u0026height=200"
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-monaco-radio-montecarlo.jpg"
                                          }
                                      ],
                           "Países Bajos":  [
                                                {
                                                    "n":  "QMusic",
                                                    "u":  "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_64.aac",
-                                                   "logo":  "https://graph.facebook.com/QmusicNL/picture?width=200\u0026height=200"
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-paises-bajos-qmusic.jpg"
+                                               },
+                                               {
+                                                   "n":  "NPO Radio 1",
+                                                   "u":  "https://icecast.omroep.nl/radio1-bb-aac",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-npo-radio-1.jpg"
+                                               },
+                                               {
+                                                   "n":  "NPO 3FM",
+                                                   "u":  "https://icecast.omroep.nl/3fm-bb-mp3",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-npo-3fm.jpg"
+                                               },
+                                               {
+                                                   "n":  "Radio 10",
+                                                   "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO10.mp3?dist=radio10_web\u0026amp;ttag=talpa_consent:0\u0026amp;gdpr=1\u0026amp;gdpr_consent=CPR8CQMPR8CRCADABCNLB7CgAAAAAEJAAAAAAAAMEgKgAVAAuACAAGQARAAmgBPADEAH4AQAAjABXADvAIQARYAjgBOwCsgIpAXmAwQAsJAJAAqACAAGQARAAmABPAHeARwBeY6AWABUAEAAMgAiABMACeAGIAd4BFgCOALzHAAwALgCuAIQUgFgAVABAADIAIgATAAngBiAHeARYAjgC8ygAIAC4BOyQAEAC5KAMAEQAJgAYgB3gEcAXmQgCABMADEAO8AjgYACAK4VADACYARwBeYyAGAEwAjgC8w.YAAAAAAAA4AA",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-10.jpg"
+                                               },
+                                               {
+                                                   "n":  "Sky Radio",
+                                                   "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-sky-radio.jpg"
+                                               },
+                                               {
+                                                   "n":  "Radio 538",
+                                                   "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-538.jpg"
+                                               },
+                                               {
+                                                   "n":  "Radio Veronica",
+                                                   "u":  "https://19993.live.streamtheworld.com/VERONICA_SC",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-veronica.jpg"
+                                               },
+                                               {
+                                                   "n":  "KINK",
+                                                   "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3",
+                                                   "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kink.jpg"
                                                }
                                            ],
                           "Perú":  [
                                        {
                                            "n":  "Exitosa Radio",
                                            "u":  "https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561",
-                                           "logo":  "https://pbs.twimg.com/profile_images/1951269649280040961/RrU47Hlk_200x200.jpg"
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-peru-exitosa-radio.jpg"
                                        },
                                        {
                                            "n":  "Radio La Zona",
                                            "u":  "https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio",
-                                           "logo":  "https://graph.facebook.com/Radiolazona/picture?width=200\u0026height=200"
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-peru-radio-la-zona.jpg"
                                        },
                                        {
                                            "n":  "Radio Nacional",
                                            "u":  "https://cdnhd.iblups.net/hls/0773874174fd4eba8bb9eff741d190dc.m3u8",
-                                           "logo":  "https://graph.facebook.com/radionacionaldelperu/picture?width=200\u0026height=200"
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-peru-radio-nacional.jpg"
                                        },
                                        {
                                            "n":  "Radio Oxígeno",
                                            "u":  "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/icecast.audio",
-                                           "logo":  "https://graph.facebook.com/RadioOxigenoFM/picture?width=200\u0026height=200"
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-peru-radio-oxigeno.jpg"
                                        },
                                        {
                                            "n":  "Radio Z Rock \u0026 Pop",
                                            "u":  "https://radioz.egostreaming.pe/radio/3e4f6a1b2c3d4e567890abcd/",
-                                           "logo":  "https://graph.facebook.com/ZRocknPop/picture?width=200\u0026height=200"
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-peru-radio-z-rock-pop.jpg"
+                                       },
+                                       {
+                                           "n":  "RPP Noticias",
+                                           "u":  "https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rpp-noticias.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Mágica",
+                                           "u":  "https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9\u0026amp;pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUo\u0026amp;sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUI\u0026amp;uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u\u0026amp;es=pe-p1-p-e-xm2-audio.cdn.mdstrm.com\u0026amp;ote=1767062598351\u0026amp;ot=f8MpWy_qc1rzl0h33cbq6g\u0026amp;proto=https\u0026amp;pz=us\u0026amp;cP=128000\u0026amp;awCollectionId=68386a6e44ba64f6064b25c9\u0026amp;liveId=6839e28eb3fdc597ac2e2e43\u0026amp;listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-magica.jpg"
+                                       },
+                                       {
+                                           "n":  "La Inolvidable",
+                                           "u":  "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-inolvidable.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Moda",
+                                           "u":  "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-moda.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Onda Cero Perú",
+                                           "u":  "https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-onda-cero-peru.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Panamericana",
+                                           "u":  "https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-panamericana.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Planeta Perú",
+                                           "u":  "https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e274f40e6b9832e37633?aid=68386a6e44ba64f6064b25c9\u0026pid=XCjk5jKHdZ70qhEDSmxLOrt4Wt4uFB3w\u0026sid=vpseitxdPyRFvFeuL2tdzKVAaDfHpwnl\u0026uid=G1y8SsWzwRbxxrlV6zfVsIuXp0yaVbCM\u0026es=us-b4-p-e-jn18-audio.cdn.mdstrm.com\u0026ote=1786742777112\u0026ot=ZfUrOwFwCXCkowILFIRcSw\u0026proto=https\u0026pz=us\u0026cP=128000\u0026awCollectionId=68386a6e44ba64f6064b25c9\u0026liveId=6839e274f40e6b9832e37633\u0026referer=https%3A%2F%2Fwww.radiosdelperu.com.pe%2F\u0026listenerId=G1y8SsWzwRbxxrlV6zfVsIuXp0yaVbCM",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-planeta-peru.jpg"
                                        }
                                    ],
                           "Portugal":  [
                                            {
                                                "n":  "Radio Comercial",
-                                               "u":  "https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8",
-                                               "logo":  "https://graph.facebook.com/RadioComercial/picture?width=200\u0026height=200"
+                                               "u":  "https://stream-icy.bauermedia.pt/comercial.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-portugal-radio-comercial.jpg"
                                            },
                                            {
                                                "n":  "RDP Int.",
                                                "u":  "https://streaming-live.rtp.pt/liveradio/rdpint80a/chunklist_DVR.m3u8",
-                                               "logo":  "https://graph.facebook.com/rtp/picture?width=200\u0026height=200"
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-portugal-rdp-int.jpg"
                                            },
                                            {
                                                "n":  "RFM",
                                                "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3",
-                                               "logo":  "https://graph.facebook.com/rfmoficial/picture?width=200\u0026height=200"
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-portugal-rfm.jpg"
+                                           },
+                                           {
+                                               "n":  "TSF",
+                                               "u":  "https://directo.tsf.pt/tsfdirecto.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-tsf.jpg"
+                                           },
+                                           {
+                                               "n":  "M80 Portugal",
+                                               "u":  "https://stream-icy.bauermedia.pt/m80nacional.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-m80-portugal.jpg"
+                                           },
+                                           {
+                                               "n":  "Cidade FM",
+                                               "u":  "https://stream-icy.bauermedia.pt/cidade.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cidade-fm.jpg"
+                                           },
+                                           {
+                                               "n":  "Rádio Renascença",
+                                               "u":  "https://22593.live.streamtheworld.com/RADIO_RENASCENCAAAC.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-renascenca.jpg"
+                                           },
+                                           {
+                                               "n":  "Smooth FM Portugal",
+                                               "u":  "https://stream-icy.bauermedia.pt/smooth.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-smooth-fm-portugal.jpg"
                                            }
                                        ],
                           "Reino Unido":  [
                                               {
                                                   "n":  "Gaydio",
                                                   "u":  "https://listen-gaydio.sharp-stream.com/gaydiouk.mp3",
-                                                  "logo":  "https://graph.facebook.com/gaydio/picture?width=200\u0026height=200"
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-reino-unido-gaydio.jpg"
                                               },
                                               {
-                                                  "n":  "Rinse FM",
+                                                  "n":  "Rinse FM UK",
                                                   "u":  "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
-                                                  "logo":  "https://graph.facebook.com/rinsefm/picture?width=200\u0026height=200"
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-reino-unido-rinse-fm.jpg"
                                               },
                                               {
                                                   "n":  "Total Rock",
                                                   "u":  "https://s3.citrus3.com:8056/stream",
-                                                  "logo":  "https://graph.facebook.com/TotalRockOnline/picture?width=200\u0026height=200"
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-reino-unido-total-rock.jpg"
+                                              },
+                                              {
+                                                  "n":  "Classic FM",
+                                                  "u":  "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-fm.jpg"
+                                              },
+                                              {
+                                                  "n":  "Heart UK",
+                                                  "u":  "https://media-ssl.musicradio.com/HeartUK",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-heart-uk.jpg"
+                                              },
+                                              {
+                                                  "n":  "Heart 80s",
+                                                  "u":  "https://media-ssl.musicradio.com/Heart80sMP3",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-heart-80s.jpg"
+                                              },
+                                              {
+                                                  "n":  "Gold UK",
+                                                  "u":  "https://media-ssl.musicradio.com/GoldMP3",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-gold-uk.jpg"
+                                              },
+                                              {
+                                                  "n":  "Smooth Chill",
+                                                  "u":  "https://media-ssl.musicradio.com/ChillMP3",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-smooth-chill.jpg"
+                                              },
+                                              {
+                                                  "n":  "Magic Radio UK",
+                                                  "u":  "https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true\u0026aw_0_1st.playerid=BMUK_TuneIn\u0026aw_0_1st.skey=7374499933\u0026stationCode=mag",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-radio-uk.jpg"
+                                              },
+                                              {
+                                                  "n":  "Virgin Radio UK",
+                                                  "u":  "https://virgin.live.stream.broadcasting.news/stream",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-virgin-radio-uk.jpg"
+                                              },
+                                              {
+                                                  "n":  "Capital FM",
+                                                  "u":  "https://media-ssl.musicradio.com/Capital",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-capital-fm.jpg"
+                                              },
+                                              {
+                                                  "n":  "Radio X",
+                                                  "u":  "https://media-ssl.musicradio.com/RadioXLondonMP3",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-x.jpg"
+                                              },
+                                              {
+                                                  "n":  "LBC News",
+                                                  "u":  "https://media-ssl.musicradio.com/LBCNewsUK",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-lbc-news.jpg"
+                                              },
+                                              {
+                                                  "n":  "Times Radio",
+                                                  "u":  "https://times.live.stream.broadcasting.news/stream",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-times-radio.jpg"
+                                              },
+                                              {
+                                                  "n":  "BBC World Service",
+                                                  "u":  "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bbc-world-service.jpg"
                                               }
                                           ],
                           "San Marino":  [
                                              {
                                                  "n":  "Radio San Marino",
                                                  "u":  "https://d18ufyp3q60j7u.cloudfront.net/radio-ch01/radio-ch01/master.m3u8",
-                                                 "logo":  "https://graph.facebook.com/SanMarinoRTV/picture?width=200\u0026height=200"
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-san-marino-radio-san-marino.jpg"
                                              }
                                          ],
                           "Suiza":  [
                                         {
                                             "n":  "Radio Swiss Jazz",
                                             "u":  "https://stream.srg-ssr.ch/srgssr/rsj/mp3/128",
-                                            "logo":  "https://graph.facebook.com/radioswissjazz/picture?width=200\u0026height=200"
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-suiza-radio-swiss-jazz.jpg"
+                                        },
+                                        {
+                                            "n":  "Radio SRF 3",
+                                            "u":  "https://stream.srg-ssr.ch/srgssr/srf3/aac/192",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-srf-3.jpg"
+                                        },
+                                        {
+                                            "n":  "Radio Swiss Pop",
+                                            "u":  "https://livestreaming-node-2.srg-ssr.ch/srgssr/rsp/mp3/128",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-swiss-pop.jpg"
+                                        },
+                                        {
+                                            "n":  "Radio Swiss Classic",
+                                            "u":  "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-swiss-classic.jpg"
+                                        },
+                                        {
+                                            "n":  "Energy Bern",
+                                            "u":  "https://energybern.ice.infomaniak.ch/energybern-high.mp3",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-energy-bern.jpg"
+                                        },
+                                        {
+                                            "n":  "Radio 24",
+                                            "u":  "https://stream.streambase.ch/radio24/mp3-192/direct/",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-24.jpg"
                                         }
                                     ],
                           "Uruguay":  [
                                           {
                                               "n":  "DelSol",
                                               "u":  "https://delsol-2.nty.uy/stream/1/",
-                                              "logo":  "https://graph.facebook.com/DelSolUy/picture?width=200\u0026height=200"
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-uruguay-delsol.jpg"
+                                          },
+                                          {
+                                              "n":  "Azul FM",
+                                              "u":  "https://azul-2.nty.uy/",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-azul-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Oceano FM",
+                                              "u":  "https://oceano-2.nty.uy/",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-oceano-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Disney Uruguay",
+                                              "u":  "https://27383.live.streamtheworld.com/DISNEY_URY_MV.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-disney-uruguay.jpg"
+                                          },
+                                          {
+                                              "n":  "Aire FM",
+                                              "u":  "https://streaming3.hostingmontevideo.com/8064/stream",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-aire-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Metrópolis FM",
+                                              "u":  "https://metropolis-web-1.nty.uy/",
+                                              "logo":  ""
                                           }
-                                      ]
-                      }
+                                      ],
+                          "Austria":  [
+                                          {
+                                              "n":  "Hitradio Ö3",
+                                              "u":  "https://ors-sn03.ors-shoutcast.at/oe3-q1a",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hitradio-o3.jpg"
+                                          },
+                                          {
+                                              "n":  "FM4",
+                                              "u":  "https://orf-live.ors-shoutcast.at/fm4-q2a",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fm4.jpg"
+                                          },
+                                          {
+                                              "n":  "Lounge FM Austria",
+                                              "u":  "https://s35.derstream.net/100austria.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-lounge-fm-austria.jpg"
+                                          },
+                                          {
+                                              "n":  "Antenne Vorarlberg",
+                                              "u":  "https://web.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-antenne-vorarlberg.jpg"
+                                          },
+                                          {
+                                              "n":  "Energy Österreich",
+                                              "u":  "https://streaming.nrjaudio.fm/ouvfydoarp52",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-energy-osterreich.jpg"
+                                          }
+                                      ],
+                          "Irlanda":  [
+                                          {
+                                              "n":  "RTÉ Radio 1",
+                                              "u":  "https://liveaudio.rte.ie/hls-radio/radio1/chunklist.m3u8",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rte-radio-1.jpg"
+                                          },
+                                          {
+                                              "n":  "RTÉ 2FM",
+                                              "u":  "https://icecast.rte.ie/2fm",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rte-2fm.jpg"
+                                          },
+                                          {
+                                              "n":  "RTÉ Gold",
+                                              "u":  "https://liveaudio.rte.ie/hls-radio/gold/chunklist.m3u8",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rte-gold.jpg"
+                                          },
+                                          {
+                                              "n":  "Today FM",
+                                              "u":  "https://stream.audioxi.com/TDAAC",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-today-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Newstalk",
+                                              "u":  "https://stream.audioxi.com/NTAAC",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-newstalk.jpg"
+                                          },
+                                          {
+                                              "n":  "FM104 Dublín",
+                                              "u":  "https://wg.cdn.tibus.net/fm104MP3128",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fm104-dublin.jpg"
+                                          },
+                                          {
+                                              "n":  "98FM Dublín",
+                                              "u":  "https://live-bauerie.sharp-stream.com/98",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-98fm-dublin.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Nova Irlanda",
+                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-nova-irlanda.jpg"
+                                          }
+                                      ],
+                          "Polonia":  [
+                                          {
+                                              "n":  "Radio ZET",
+                                              "u":  "https://hub.radiostream.pl/stream.pls?radio=8400\u0026type=none\u0026dist=zet\u0026app=none\u0026coding=aac\u0026redirect=true",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-zet.jpg"
+                                          },
+                                          {
+                                              "n":  "RMF FM",
+                                              "u":  "https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rmf-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Eska",
+                                              "u":  "https://waw.ic.smcdn.pl/2380-1.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-eska.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio 357",
+                                              "u":  "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-357.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Nowy Świat",
+                                              "u":  "https://stream.nowyswiat.online/aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-nowy-swiat.jpg"
+                                          },
+                                          {
+                                              "n":  "VOX FM",
+                                              "u":  "https://ic2.smcdn.pl/3990-1.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-vox-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Antyradio",
+                                              "u":  "https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-antyradio.jpg"
+                                          }
+                                      ],
+                          "Rumanía":  [
+                                          {
+                                              "n":  "Kiss FM Rumanía",
+                                              "u":  "https://live.kissfm.ro/kissfm.aacp",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kiss-fm-rumania.jpg"
+                                          },
+                                          {
+                                              "n":  "Magic FM Rumanía",
+                                              "u":  "https://live.magicfm.ro/magicfm.aacp",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-fm-rumania.jpg"
+                                          },
+                                          {
+                                              "n":  "Europa FM Rumanía",
+                                              "u":  "https://astreaming.edi.ro:8443/EuropaFM_aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-europa-fm-rumania.jpg"
+                                          },
+                                          {
+                                              "n":  "Virgin Radio Rumanía",
+                                              "u":  "https://astreaming.edi.ro:8443/VirginRadio_aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-virgin-radio-rumania.jpg"
+                                          },
+                                          {
+                                              "n":  "RockFM Rumanía",
+                                              "u":  "https://live.rockfm.ro/rockfm.aacp",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rockfm-rumania.jpg"
+                                          },
+                                          {
+                                              "n":  "Dance FM Rumanía",
+                                              "u":  "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-dance-fm-rumania.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Guerrilla",
+                                              "u":  "https://live.guerrillaradio.ro:8443/guerrilla.aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-guerrilla.jpg"
+                                          }
+                                      ],
+                          "Bulgaria":  [
+                                           {
+                                               "n":  "Radio Vitosha",
+                                               "u":  "https://bss1.neterra.tv/vitosha/vitosha.m3u8",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-vitosha.jpg"
+                                           },
+                                           {
+                                               "n":  "bTV Radio",
+                                               "u":  "https://cdn.bweb.bg/radio/btv-radio.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-btv-radio.jpg"
+                                           },
+                                           {
+                                               "n":  "Radio Veselina",
+                                               "u":  "https://bss1.neterra.tv/veselina/veselina.m3u8",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-veselina.jpg"
+                                           },
+                                           {
+                                               "n":  "Radio Nova Bulgaria",
+                                               "u":  "https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-nova-bulgaria.jpg"
+                                           },
+                                           {
+                                               "n":  "Radio 1 Rock",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?dist=WEBSITEBG",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-1-rock.jpg"
+                                           },
+                                           {
+                                               "n":  "Radio Nostalgia Bulgaria",
+                                               "u":  "https://sc.mpbnl.nl/radionostalgia.mp3",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-nostalgia-bulgaria.jpg"
+                                           }
+                                       ],
+                          "Ucrania":  [
+                                          {
+                                              "n":  "Kiss FM Ucrania",
+                                              "u":  "https://online.kissfm.ua/KissFM_Ukr",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kiss-fm-ucrania.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Relax Ucrania",
+                                              "u":  "https://online.radiorelax.ua/RadioRelax",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-relax-ucrania.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Roks Classic Rock",
+                                              "u":  "https://online.radioroks.ua/RadioROKS_ClassicRock_HD",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-roks-classic-rock.jpg"
+                                          }
+                                      ],
+                          "Marruecos":  [
+                                            {
+                                                "n":  "Hit Radio Maroc",
+                                                "u":  "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hit-radio-maroc.jpg"
+                                            },
+                                            {
+                                                "n":  "Medi1 Radio",
+                                                "u":  "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-medi1-radio.jpg"
+                                            },
+                                            {
+                                                "n":  "MFM Radio",
+                                                "u":  "https://a5.asurahosting.com:7980/radio.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mfm-radio.jpg"
+                                            },
+                                            {
+                                                "n":  "Radio Mars",
+                                                "u":  "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-mars.jpg"
+                                            },
+                                            {
+                                                "n":  "Radio Plus Agadir",
+                                                "u":  "https://stream-158.zeno.fm/bqdbb6hd0neuv",
+                                                "logo":  ""
+                                            },
+                                            {
+                                                "n":  "Cap Radio",
+                                                "u":  "https://listen.radioking.com/radio/710810/stream/776366",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cap-radio.jpg"
+                                            },
+                                            {
+                                                "n":  "Medina FM",
+                                                "u":  "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-medina-fm.jpg"
+                                            }
+                                        ],
+                          "Suecia":  [
+                                         {
+                                             "n":  "Mix Megapol",
+                                             "u":  "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mix-megapol.jpg"
+                                         },
+                                         {
+                                             "n":  "RIX FM",
+                                             "u":  "https://fm01-ice.stream.khz.se/fm01_mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rix-fm.jpg"
+                                         },
+                                         {
+                                             "n":  "Sveriges Radio P3",
+                                             "u":  "https://edge1.sr.se/p3-aac-320",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-sveriges-radio-p3.jpg"
+                                         },
+                                         {
+                                             "n":  "Rockklassiker",
+                                             "u":  "https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rockklassiker.jpg"
+                                         },
+                                         {
+                                             "n":  "Star FM Suecia",
+                                             "u":  "https://fm05-ice.stream.khz.se/fm05_aac",
+                                             "logo":  ""
+                                         }
+                                     ],
+                          "Grecia":  [
+                                         {
+                                             "n":  "Pepper 96.6",
+                                             "u":  "https://stream.radiojar.com/pepper.m4a",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-pepper-96-6.jpg"
+                                         },
+                                         {
+                                             "n":  "Menta 88",
+                                             "u":  "https://netradio.live24.gr/menta88ath?1699021717",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-menta-88.jpg"
+                                         },
+                                         {
+                                             "n":  "Rock FM 96.9 Atenas",
+                                             "u":  "https://az10.yesstreaming.net:8060/radio.mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rock-fm-96-9-atenas.jpg"
+                                         },
+                                         {
+                                             "n":  "Vanilla Radio",
+                                             "u":  "https://smooth.vanillaradio.com:8032/live",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-vanilla-radio.jpg"
+                                         }
+                                     ],
+                          "Chile":  [
+                                        {
+                                            "n":  "Bío Bío Chile",
+                                            "u":  "https://unlimited3-cl.dps.live/biobiosantiago/mp3/icecast.audio",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bio-bio-chile.jpg"
+                                        },
+                                        {
+                                            "n":  "Play FM",
+                                            "u":  "https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-play-fm.jpg"
+                                        },
+                                        {
+                                            "n":  "Sonar FM",
+                                            "u":  "https://mdstrm.com/audio/5c915724519bce27671c4d15/icecast.audio?property=radiobox",
+                                            "logo":  ""
+                                        },
+                                        {
+                                            "n":  "Radio Corazón Chile",
+                                            "u":  "https://24503.live.streamtheworld.com/CORAZON_SC",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-corazon-chile.jpg"
+                                        },
+                                        {
+                                            "n":  "Imagina FM",
+                                            "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/IMAGINA_SC",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-imagina-fm.jpg"
+                                        },
+                                        {
+                                            "n":  "FM Plus Chile",
+                                            "u":  "https://conectapp.misradios.cl/radio/fmplus.mp3",
+                                            "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fm-plus-chile.jpg"
+                                        }
+                                    ],
+                          "Ecuador":  [
+                                          {
+                                              "n":  "Radio Canela",
+                                              "u":  "https://canelaradio.makrodigital.com/stream/canelaradioquito",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-canela.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio La Otra",
+                                              "u":  "https://laotrafm.makrodigital.com/stream/laotrafmquito",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-la-otra.jpg"
+                                          },
+                                          {
+                                              "n":  "Radio Disney Ecuador",
+                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ECU_GYAAC.aac",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-disney-ecuador.jpg"
+                                          },
+                                          {
+                                              "n":  "Los 40 Ecuador",
+                                              "u":  "https://streamingecuador.com:7051/stream",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-los-40-ecuador.jpg"
+                                          },
+                                          {
+                                              "n":  "Armónica FM",
+                                              "u":  "https://armonicafm.makrodigital.com:9570/stream",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-armonica-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "La Metro Ecuador",
+                                              "u":  "https://ddycmnicl95kp.cloudfront.net/live/5atd83cxm3is/master.m3u8",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-metro-ecuador.jpg"
+                                          }
+                                      ],
+                          "Venezuela":  [
+                                            {
+                                                "n":  "La Mega 107.3",
+                                                "u":  "https://acp4.lorini.net:2050/stream",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-mega-107-3.jpg"
+                                            },
+                                            {
+                                                "n":  "Rumbera 98.7",
+                                                "u":  "https://stream.zeno.fm/85y72q4wzdfuv",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rumbera-98-7.jpg"
+                                            },
+                                            {
+                                                "n":  "Fiesta 106.5",
+                                                "u":  "https://acp2.lorini.net:58200/stream",
+                                                "logo":  ""
+                                            },
+                                            {
+                                                "n":  "Éxitos 99.9",
+                                                "u":  "https://acp4.lorini.net:2070/stream",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-exitos-99-9.jpg"
+                                            },
+                                            {
+                                                "n":  "Radio La Romántica",
+                                                "u":  "https://stream.zeno.fm/28hgnyp8568uv",
+                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-la-romantica.jpg"
+                                            },
+                                            {
+                                                "n":  "Estéreo 88.7",
+                                                "u":  "https://stream.zeno.fm/3e2keb1e7tzuv",
+                                                "logo":  ""
+                                            }
+                                        ],
+                          "Bolivia":  [
+                                          {
+                                              "n":  "Radio Fides La Paz",
+                                              "u":  "https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-fides-la-paz.jpg"
+                                          },
+                                          {
+                                              "n":  "FM La Paz 96.7",
+                                              "u":  "https://spanel.gcomstreaming.com:7008/stream",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fm-la-paz-96-7.jpg"
+                                          },
+                                          {
+                                              "n":  "Eres Radio 98.5",
+                                              "u":  "https://sp5.servidorrprivado.com/8789/stream",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-eres-radio-98-5.jpg"
+                                          },
+                                          {
+                                              "n":  "Estelar FM",
+                                              "u":  "https://a3.asurahosting.com:6080/radio.mp3",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-estelar-fm.jpg"
+                                          },
+                                          {
+                                              "n":  "Mega DJ 89.9",
+                                              "u":  "https://stream.zeno.fm/zyu31nv6twzuv",
+                                              "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mega-dj-89-9.jpg"
+                                          }
+                                      ],
+                          "Paraguay":  [
+                                           {
+                                               "n":  "Monumental 1080",
+                                               "u":  "https://mdstrm.com/audio/62d81ca6a459e4082203c95b/icecast.audio",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-monumental-1080.jpg"
+                                           },
+                                           {
+                                               "n":  "Rock \u0026 Pop Paraguay",
+                                               "u":  "https://cp9.serverse.com/proxy/rockandpop/stream",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rock-pop-paraguay.jpg"
+                                           },
+                                           {
+                                               "n":  "Radio Disney Paraguay",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_PAR_ASAAC.m3u8?dist=web-radiodisney",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-disney-paraguay.jpg"
+                                           },
+                                           {
+                                               "n":  "Cardinal Romance",
+                                               "u":  "https://ny1.radio.primcast.com/8350/stream",
+                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cardinal-romance.jpg"
+                                           }
+                                       ],
+                          "República Dominicana":  [
+                                                       {
+                                                           "n":  "Fuego 90.1",
+                                                           "u":  "https://radiordomi.com/8390/stream",
+                                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fuego-90-1.jpg"
+                                                       },
+                                                       {
+                                                           "n":  "Los 40 Dominicana",
+                                                           "u":  "https://stream.zeno.fm/sse58hcighnvv?dist=los40-web-live_streaming_play",
+                                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-los-40-dominicana.jpg"
+                                                       },
+                                                       {
+                                                           "n":  "La Z101",
+                                                           "u":  "https://streaming.z101digital.com/z101?cb=1779372229211",
+                                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-z101.jpg"
+                                                       },
+                                                       {
+                                                           "n":  "Zol 106.5",
+                                                           "u":  "https://stream.zeno.fm/w6x7q7dtpy5tv",
+                                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-zol-106-5.jpg"
+                                                       },
+                                                       {
+                                                           "n":  "Monumental 100.3",
+                                                           "u":  "https://radio2.grupointernet.com/8103/stream",
+                                                           "logo":  ""
+                                                       },
+                                                       {
+                                                           "n":  "Ritmo 96.5",
+                                                           "u":  "https://stream.zenolive.com/y0br5ck4ququv",
+                                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-ritmo-96-5.jpg"
+                                                       }
+                                                   ],
+                          "Puerto Rico":  [
+                                              {
+                                                  "n":  "La Nueva 94",
+                                                  "u":  "https://liveaudio.lamusica.com/PR_WODA_icy",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-nueva-94.jpg"
+                                              },
+                                              {
+                                                  "n":  "Zeta 93",
+                                                  "u":  "https://liveaudio.lamusica.com/PR_WZNT_icy",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-zeta-93.jpg"
+                                              },
+                                              {
+                                                  "n":  "Hot 102",
+                                                  "u":  "https://server7.servistreaming.com/proxy/hot?mp=%2Fstream%3Ftype%3D.mp3\u0026_=1",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hot-102.jpg"
+                                              },
+                                              {
+                                                  "n":  "Magic 97.3",
+                                                  "u":  "https://a4.asurahosting.com:6760/radio.mp3",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-97-3.jpg"
+                                              },
+                                              {
+                                                  "n":  "La Mega 106.9",
+                                                  "u":  "https://liveaudio.lamusica.com/PR_WMEG/playlist.m3u8",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-mega-106-9.jpg"
+                                              },
+                                              {
+                                                  "n":  "La X Puerto Rico",
+                                                  "u":  "https://stream.eleden.com:8230/lax.aac",
+                                                  "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-x-puerto-rico.jpg"
+                                              }
+                                          ],
+                          "Cuba":  [
+                                       {
+                                           "n":  "Radio Rebelde",
+                                           "u":  "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/kHKL7tWd",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-rebelde.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Habana Cuba",
+                                           "u":  "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-habana-cuba.jpg"
+                                       },
+                                       {
+                                           "n":  "Radio Progreso",
+                                           "u":  "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/XjfW7qWN",
+                                           "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-progreso.jpg"
+                                       },
+                                       {
+                                           "n":  "La salsa cubana",
+                                           "u":  "https://stream.zeno.fm/uf2r0d5ny39uv",
+                                           "logo":  ""
+                                       }
+                                   ],
+                          "Costa Rica":  [
+                                             {
+                                                 "n":  "Radio Columbia",
+                                                 "u":  "https://s2.radio.co/s83b86382e/listen",
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-columbia.jpg"
+                                             },
+                                             {
+                                                 "n":  "Radio Dos",
+                                                 "u":  "https://s5.radio.co/sd515b7b34/listen",
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-dos.jpg"
+                                             },
+                                             {
+                                                 "n":  "Urbano 106",
+                                                 "u":  "https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1",
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-urbano-106.jpg"
+                                             },
+                                             {
+                                                 "n":  "Radio Musical 97.5",
+                                                 "u":  "https://live.turadio.stream:7005/stream?type=http\u0026nocache=596",
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-musical-97-5.jpg"
+                                             },
+                                             {
+                                                 "n":  "Amor FM 93.9",
+                                                 "u":  "https://player.hostingtico.com/proxy/8094",
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-amor-fm-93-9.jpg"
+                                             },
+                                             {
+                                                 "n":  "94.7 Costa Rica",
+                                                 "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC.aac?_=819140",
+                                                 "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-94-7-costa-rica.jpg"
+                                             }
+                                         ],
+                          "Brasil":  [
+                                         {
+                                             "n":  "Jovem Pan FM",
+                                             "u":  "https://stream.zeno.fm/c45wbq2us3buv",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-jovem-pan-fm.jpg"
+                                         },
+                                         {
+                                             "n":  "Rádio Mix",
+                                             "u":  "https://stream.hospedandosites.com.br/8034/stream",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-mix.jpg"
+                                         },
+                                         {
+                                             "n":  "BH FM",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bh-fm.jpg"
+                                         },
+                                         {
+                                             "n":  "Kiss FM São Paulo",
+                                             "u":  "https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac",
+                                             "logo":  ""
+                                         },
+                                         {
+                                             "n":  "FM O Dia",
+                                             "u":  "https://wz7.servidoresbrasil.com:8274/stream",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fm-o-dia.jpg"
+                                         },
+                                         {
+                                             "n":  "CBN São Paulo",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cbn-sao-paulo.jpg"
+                                         },
+                                         {
+                                             "n":  "Rádio Disney Brasil",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-disney-brasil.jpg"
+                                         },
+                                         {
+                                             "n":  "Antena 1 Brasil",
+                                             "u":  "https://audio-edge-es6pf.mia.g.radiomast.io/40c44345-d17d-4256-a221-3af1b3e452f7",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-antena-1-brasil.jpg"
+                                         },
+                                         {
+                                             "n":  "Rádio Rock 89.1",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac?dist=site-89fm",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-rock-89-1.jpg"
+                                         }
+                                     ],
+                          "Canadá":  [
+                                         {
+                                             "n":  "CBC Radio One",
+                                             "u":  "https://26733.live.streamtheworld.com/CBLAFM_CBC_SC",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cbc-radio-one.jpg"
+                                         },
+                                         {
+                                             "n":  "ICI Première Montréal",
+                                             "u":  "https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/master.m3u8",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-ici-premiere-montreal.jpg"
+                                         },
+                                         {
+                                             "n":  "WEFUNK",
+                                             "u":  "https://s-17.wefunkradio.com:8443/wefunk64.mp3",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wefunk.jpg"
+                                         },
+                                         {
+                                             "n":  "101.9 Rock",
+                                             "u":  "https://rogers-hls.leanstream.co/rogers/nor1019.stream/icy?environment=tunein\u0026args=tunein_01",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-101-9-rock.jpg"
+                                         },
+                                         {
+                                             "n":  "CFMZ Classical FM",
+                                             "u":  "https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2",
+                                             "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cfmz-classical-fm.jpg"
+                                         }
+                                     ]
+                      },
+    "generos":  {
+                    "Pop":  [
+                                {
+                                    "n":  "Heart UK",
+                                    "u":  "https://media-ssl.musicradio.com/HeartUK",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-heart-uk.jpg"
+                                },
+                                {
+                                    "n":  "NRJ Hits",
+                                    "u":  "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj\u0026aw_0_req.userConsentV2=\u0026aw_0_1st.station=NRJ-Hits",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nrj-hits.jpg"
+                                },
+                                {
+                                    "n":  "Top Hits",
+                                    "u":  "https://api.onlyhit.us/tophits",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-top-hits.jpg"
+                                },
+                                {
+                                    "n":  "Pulse 102.7",
+                                    "u":  "https://a10.asurahosting.com:7100/radio.mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-pulse-102-7.jpg"
+                                },
+                                {
+                                    "n":  "Capital FM",
+                                    "u":  "https://media-ssl.musicradio.com/Capital",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-capital-fm.jpg"
+                                },
+                                {
+                                    "n":  "Hits Radio UK",
+                                    "u":  "https://stream-mz.hellorayo.co.uk/net1peterborough.mp3?direct=true\u0026aw_0_1st.skey=1602676850",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hits-radio-uk.jpg"
+                                },
+                                {
+                                    "n":  "Radio Swiss Pop",
+                                    "u":  "https://livestreaming-node-2.srg-ssr.ch/srgssr/rsp/mp3/128",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-swiss-pop.jpg"
+                                },
+                                {
+                                    "n":  "Hitradio Ö3",
+                                    "u":  "https://ors-sn03.ors-shoutcast.at/oe3-q1a",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hitradio-o3.jpg"
+                                },
+                                {
+                                    "n":  "SWR3",
+                                    "u":  "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-swr3.jpg"
+                                },
+                                {
+                                    "n":  "Bayern 3",
+                                    "u":  "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bayern-3.jpg"
+                                },
+                                {
+                                    "n":  "Antenne Bayern",
+                                    "u":  "https://stream.antenne.de/antenne/stream/mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-antenne-bayern.jpg"
+                                },
+                                {
+                                    "n":  "QMusic",
+                                    "u":  "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_64.aac",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-paises-bajos-qmusic.jpg"
+                                },
+                                {
+                                    "n":  "Radio 538",
+                                    "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-538.jpg"
+                                },
+                                {
+                                    "n":  "Radio Comercial",
+                                    "u":  "https://stream-icy.bauermedia.pt/comercial.aac",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-portugal-radio-comercial.jpg"
+                                },
+                                {
+                                    "n":  "RTL 102.5",
+                                    "u":  "https://streamingv2.shoutcast.com/rtl-1025",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtl-102-5.jpg"
+                                },
+                                {
+                                    "n":  "Radio 105 Italia",
+                                    "u":  "https://icecast.unitedradio.it/Radio105.mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-105-italia.jpg"
+                                },
+                                {
+                                    "n":  "Radio ZET",
+                                    "u":  "https://hub.radiostream.pl/stream.pls?radio=8400\u0026type=none\u0026dist=zet\u0026app=none\u0026coding=aac\u0026redirect=true",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-zet.jpg"
+                                },
+                                {
+                                    "n":  "Mix Megapol",
+                                    "u":  "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mix-megapol.jpg"
+                                },
+                                {
+                                    "n":  "181.FM Power 181",
+                                    "u":  "https://listen.181fm.com/181-power_128k.mp3",
+                                    "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-power-181.jpg"
+                                }
+                            ],
+                    "Rock":  [
+                                 {
+                                     "n":  "Virgin Radio Italia",
+                                     "u":  "https://icy.unitedradio.it/Virgin.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-virgin-radio-italia.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio Freccia",
+                                     "u":  "https://streamingv2.shoutcast.com/radiofreccia",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-freccia.jpg"
+                                 },
+                                 {
+                                     "n":  "Rock Antenne",
+                                     "u":  "https://mp3channels.webradio.antenne.de/rockantenne",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rock-antenne.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio X Classic Rock",
+                                     "u":  "https://media-ice.musicradio.com/RadioXClassicRockMP3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-x-classic-rock.jpg"
+                                 },
+                                 {
+                                     "n":  "Planet Rock UK",
+                                     "u":  "https://stream-mz.hellorayo.co.uk/planetrock.mp3?direct=true\u0026aw_0_1st.skey=1602676850",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-planet-rock-uk.jpg"
+                                 },
+                                 {
+                                     "n":  "OÜI FM",
+                                     "u":  "https://ouifm.ice.infomaniak.ch/ouifm-high.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-oui-fm.jpg"
+                                 },
+                                 {
+                                     "n":  "RFM Pop-Rock",
+                                     "u":  "https://stream.rfm.fr/rfm-wr10.aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rfm-pop-rock.jpg"
+                                 },
+                                 {
+                                     "n":  "Arrow Classic Rock",
+                                     "u":  "https://stream.player.arrow.nl/arrowcr",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-arrow-classic-rock.jpg"
+                                 },
+                                 {
+                                     "n":  "KINK",
+                                     "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kink.jpg"
+                                 },
+                                 {
+                                     "n":  "KEXP",
+                                     "u":  "https://kexp.streamguys1.com/kexp160.aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kexp.jpg"
+                                 },
+                                 {
+                                     "n":  "Megarock Radio",
+                                     "u":  "https://stream.megarockradio.net/stream",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-megarock-radio.jpg"
+                                 },
+                                 {
+                                     "n":  "Rádio Rock 89.1",
+                                     "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac?dist=site-89fm",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-rock-89-1.jpg"
+                                 },
+                                 {
+                                     "n":  "The Classic Rock Brasil",
+                                     "u":  "https://stream.zeno.fm/nbq1aq62gd0uv",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-the-classic-rock-brasil.jpg"
+                                 },
+                                 {
+                                     "n":  "FM Rock \u0026 Pop",
+                                     "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-argentina-fm-rock-pop.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio Oxígeno",
+                                     "u":  "https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/icecast.audio",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-peru-radio-oxigeno.jpg"
+                                 },
+                                 {
+                                     "n":  "Radioacktiva",
+                                     "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVAAAC.aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-colombia-radioacktiva.jpg"
+                                 },
+                                 {
+                                     "n":  "Bandit Classic Rock",
+                                     "u":  "https://wr11-ice.stream.khz.se/wr11_mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bandit-classic-rock.jpg"
+                                 },
+                                 {
+                                     "n":  "Best of Rock Alternative",
+                                     "u":  "https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-best-of-rock-alternative.jpg"
+                                 }
+                             ],
+                    "Love":  [
+                                 {
+                                     "n":  "Love Radio UK",
+                                     "u":  "https://loveradio.streamingmedia.it/england",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-love-radio-uk.jpg"
+                                 },
+                                 {
+                                     "n":  "Lovetimes",
+                                     "u":  "https://c15.radioboss.fm:8152/stream",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-lovetimes.jpg"
+                                 },
+                                 {
+                                     "n":  "RdMix Love Songs",
+                                     "u":  "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rdmix-love-songs.jpg"
+                                 },
+                                 {
+                                     "n":  "M80 Ballads",
+                                     "u":  "https://stream-icy.bauermedia.pt/m80ballads.aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-m80-ballads.jpg"
+                                 },
+                                 {
+                                     "n":  "Bésame Medellín",
+                                     "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC.aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-besame-medellin.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio Romántica",
+                                     "u":  "https://stream.zeno.fm/cploshirboutv",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-romantica.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio La Romántica",
+                                     "u":  "https://stream.zeno.fm/28hgnyp8568uv",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-la-romantica.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio del Amor",
+                                     "u":  "https://stream.zeno.fm/z7re4u64gd0uv",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-del-amor.jpg"
+                                 },
+                                 {
+                                     "n":  "La Inolvidable",
+                                     "u":  "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-inolvidable.jpg"
+                                 },
+                                 {
+                                     "n":  "Bandit Ballads",
+                                     "u":  "https://wr21-ice.stream.khz.se/wr21_aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bandit-ballads.jpg"
+                                 },
+                                 {
+                                     "n":  "Magic FM Love",
+                                     "u":  "https://dc.digi.live.kissfm.ro/magiclove",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-fm-love.jpg"
+                                 },
+                                 {
+                                     "n":  "Top Balada Radio",
+                                     "u":  "https://radio.dominiserver.com/proxy/topbaladaradio?mp=/stream",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-top-balada-radio.jpg"
+                                 },
+                                 {
+                                     "n":  "Kalp FM",
+                                     "u":  "https://yayin.kalpfm.com:8080/",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kalp-fm.jpg"
+                                 },
+                                 {
+                                     "n":  "Amor FM 93.9",
+                                     "u":  "https://player.hostingtico.com/proxy/8094",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-amor-fm-93-9.jpg"
+                                 },
+                                 {
+                                     "n":  "Baladas de Oro",
+                                     "u":  "https://usa3.fastcast4u.com/proxy/hwmgkabt/stream",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-baladas-de-oro.jpg"
+                                 },
+                                 {
+                                     "n":  "Love Live New York",
+                                     "u":  "https://streaming.radiostreamlive.com/radiolovelive_devices",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-love-live-new-york.jpg"
+                                 },
+                                 {
+                                     "n":  "Baladas en inglés RDC",
+                                     "u":  "https://stream.zeno.fm/a0zv4rck04gvv",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-baladas-en-ingles-rdc.jpg"
+                                 }
+                             ],
+                    "80s y 90s":  [
+                                      {
+                                          "n":  "Heart 80s",
+                                          "u":  "https://media-ssl.musicradio.com/Heart80sMP3",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-heart-80s.jpg"
+                                      },
+                                      {
+                                          "n":  "Heart 90s",
+                                          "u":  "https://media-ssl.musicradio.com/Heart90sMP3",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-heart-90s.jpg"
+                                      },
+                                      {
+                                          "n":  "Absolute Radio 80s",
+                                          "u":  "https://stream-ar.hellorayo.co.uk/absolute80shigh.aac?aw_0_1st.skey=1602676850\u0026direct=true\u0026rp_source=1",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-absolute-radio-80s.jpg"
+                                      },
+                                      {
+                                          "n":  "Nostalgie 80",
+                                          "u":  "https://streaming.nrjaudio.fm/ou8ovpgk7oiu",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nostalgie-80.jpg"
+                                      },
+                                      {
+                                          "n":  "70 80 90",
+                                          "u":  "https://rblive.it:8170/radio.mp3",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-70-80-90.jpg"
+                                      },
+                                      {
+                                          "n":  "80 Hits Brasil",
+                                          "u":  "https://stm5.painelcast.com:7662/stream",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-80-hits-brasil.jpg"
+                                      },
+                                      {
+                                          "n":  "80s Forever",
+                                          "u":  "https://premium.shoutcastsolutions.com/radio/8050/256.mp3",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-80s-forever.jpg"
+                                      },
+                                      {
+                                          "n":  "80s Zoom",
+                                          "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM03AAC226_SC.mp3",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-80s-zoom.jpg"
+                                      },
+                                      {
+                                          "n":  "RdMix 70s 80s 90s",
+                                          "u":  "https://cast1.torontocast.com:1830/stream",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rdmix-70s-80s-90s.jpg"
+                                      },
+                                      {
+                                          "n":  "RdMix Italo Disco 80s",
+                                          "u":  "https://cast1.torontocast.com:2130/stream",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rdmix-italo-disco-80s.jpg"
+                                      },
+                                      {
+                                          "n":  "La Retro 80s Chile",
+                                          "u":  "https://s2.radio.co:80/s9ecef4f68/listen",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-retro-80s-chile.jpg"
+                                      },
+                                      {
+                                          "n":  "Magic FM 80s",
+                                          "u":  "https://live.kissfm.ro/Magic-80s",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-fm-80s.jpg"
+                                      },
+                                      {
+                                          "n":  "Magic FM 90s",
+                                          "u":  "https://live.kissfm.ro/Magic-90s",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-fm-90s.jpg"
+                                      },
+                                      {
+                                          "n":  "Oldie Antenne",
+                                          "u":  "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-oldie-antenne.jpg"
+                                      },
+                                      {
+                                          "n":  "La Noventera",
+                                          "u":  "https://host.gometri.com/proxy/lanoventera/stream/",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-noventera.jpg"
+                                      },
+                                      {
+                                          "n":  "EuroDance 90",
+                                          "u":  "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-eurodance-90.jpg"
+                                      },
+                                      {
+                                          "n":  "181.FM Awesome 80s",
+                                          "u":  "https://listen.181fm.com/181-awesome80s_128k.mp3",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-awesome-80s.jpg"
+                                      },
+                                      {
+                                          "n":  "Oxygen 80s",
+                                          "u":  "https://oxygenmusic.hu:8443/oxygenthe80shits",
+                                          "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-oxygen-80s.jpg"
+                                      }
+                                  ],
+                    "Dance":  [
+                                  {
+                                      "n":  "Intense Radio",
+                                      "u":  "https://secure.live-streams.nl/main",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-intense-radio.jpg"
+                                  },
+                                  {
+                                      "n":  "Heart Dance",
+                                      "u":  "https://media-ssl.musicradio.com/HeartDanceMP3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-heart-dance.jpg"
+                                  },
+                                  {
+                                      "n":  "Capital Dance",
+                                      "u":  "https://icecast.thisisdax.com/CapitalDanceMP3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-capital-dance.jpg"
+                                  },
+                                  {
+                                      "n":  "Kiss Dance UK",
+                                      "u":  "https://stream-kiss.hellorayo.co.uk/kissdance.aac?direct=true\u0026aw_0_1st.skey=1602676850\u0026rp_source=1\u0026=\u0026\u0026___cb=60456375243858",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kiss-dance-uk.jpg"
+                                  },
+                                  {
+                                      "n":  "m2o",
+                                      "u":  "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-m2o.jpg"
+                                  },
+                                  {
+                                      "n":  "RTL 102.5 Disco",
+                                      "u":  "https://streamingv2.shoutcast.com/rtl-1025-doc_48.aac",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-rtl-102-5-disco.jpg"
+                                  },
+                                  {
+                                      "n":  "TechnoBase.FM",
+                                      "u":  "https://listener3.mp3.tb-group.fm/tb.mp3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-technobase-fm.jpg"
+                                  },
+                                  {
+                                      "n":  "House Nation UK",
+                                      "u":  "https://streaming.radio.co/s06bd9d805/listen",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-house-nation-uk.jpg"
+                                  },
+                                  {
+                                      "n":  "One World Radio",
+                                      "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-one-world-radio.jpg"
+                                  },
+                                  {
+                                      "n":  "Chillhouse Live",
+                                      "u":  "https://stream.chillhouse-live.com/live",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-chillhouse-live.jpg"
+                                  },
+                                  {
+                                      "n":  "Dance FM Rumanía",
+                                      "u":  "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-dance-fm-rumania.jpg"
+                                  },
+                                  {
+                                      "n":  "NRJ Club",
+                                      "u":  "https://streaming.nrjaudio.fm/ou8vm6gk7oiu",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nrj-club.jpg"
+                                  },
+                                  {
+                                      "n":  "FG Radio",
+                                      "u":  "https://radiofg.impek.com/fg",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fg-radio.jpg"
+                                  },
+                                  {
+                                      "n":  "Dance UK",
+                                      "u":  "https://dancestream.danceradiouk.com/stream/1/stream.mp3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-dance-uk.jpg"
+                                  },
+                                  {
+                                      "n":  "Club Dance Chile",
+                                      "u":  "https://audio.bitsur.cl/8002/stream",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-club-dance-chile.jpg"
+                                  },
+                                  {
+                                      "n":  "Trance is Star Radio",
+                                      "u":  "https://myradio24.org/tisradio",
+                                      "logo":  ""
+                                  },
+                                  {
+                                      "n":  "Vanilla Radio Deep",
+                                      "u":  "https://stream.vanillaradio.com:8003/live",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-vanilla-radio-deep.jpg"
+                                  },
+                                  {
+                                      "n":  "Hotmix Dance",
+                                      "u":  "https://streaming.hotmixradio.com/hotmix-lounge-en-mp3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hotmix-dance.jpg"
+                                  },
+                                  {
+                                      "n":  "Amsterdam Trance",
+                                      "u":  "https://strm112.1.fm/atr_mobile_mp3",
+                                      "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-amsterdam-trance.jpg"
+                                  }
+                              ],
+                    "Latina":  [
+                                   {
+                                       "n":  "Olímpica Stereo Medellín",
+                                       "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-olimpica-stereo-medellin.jpg"
+                                   },
+                                   {
+                                       "n":  "Colombia Salsa Dura",
+                                       "u":  "https://play10.tikast.com/proxy/colsalsadura?mp=/stream",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-colombia-salsa-dura.jpg"
+                                   },
+                                   {
+                                       "n":  "Top Salsa Radio",
+                                       "u":  "https://radio.dominiserver.com/proxy/topsalsaradio?mp=/stream",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-top-salsa-radio.jpg"
+                                   },
+                                   {
+                                       "n":  "Top Merengue Radio",
+                                       "u":  "https://radio.dominiserver.com/proxy/topmerengueradio?mp=/stream",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-top-merengue-radio.jpg"
+                                   },
+                                   {
+                                       "n":  "Top Bachata Radio",
+                                       "u":  "https://radio.dominiserver.com/proxy/topbachata?mp=/stream",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-top-bachata-radio.jpg"
+                                   },
+                                   {
+                                       "n":  "Bachata FM",
+                                       "u":  "https://stream.zeno.fm/4nky4dtvqp8uv",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bachata-fm.jpg"
+                                   },
+                                   {
+                                       "n":  "Salsa Romántica Caracas",
+                                       "u":  "https://stream.zeno.fm/ftly191pojttv",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-salsa-romantica-caracas.jpg"
+                                   },
+                                   {
+                                       "n":  "Mix 89.9 Medellín",
+                                       "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mix-89-9-medellin.jpg"
+                                   },
+                                   {
+                                       "n":  "Salsa y más Cali",
+                                       "u":  "https://stream.zeno.fm/42w3pfn7pzzuv",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-salsa-y-mas-cali.jpg"
+                                   },
+                                   {
+                                       "n":  "La Salsa Maestra",
+                                       "u":  "https://stream.zeno.fm/c1skkw28pfeuv",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-salsa-maestra.jpg"
+                                   },
+                                   {
+                                       "n":  "La Mega Medellín",
+                                       "u":  "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632cb48f613bac0856b931ab",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-mega-medellin.jpg"
+                                   },
+                                   {
+                                       "n":  "El Sol Medellín",
+                                       "u":  "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632c9d30aa9ace684913b853",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-el-sol-medellin.jpg"
+                                   },
+                                   {
+                                       "n":  "Radio Moda",
+                                       "u":  "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-moda.jpg"
+                                   },
+                                   {
+                                       "n":  "Mega 96.3 Los Ángeles",
+                                       "u":  "https://liveaudio.lamusica.com/LA_KXOL_icy",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mega-96-3-los-angeles.jpg"
+                                   },
+                                   {
+                                       "n":  "Clásicos Reggaetón",
+                                       "u":  "https://stream.zeno.fm/2g1qkn4cbpeuv",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-clasicos-reggaeton.jpg"
+                                   },
+                                   {
+                                       "n":  "Salsa Pa\u0027l Mundo",
+                                       "u":  "https://usa18.fastcast4u.com/proxy/hrodri02?mp=/1",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-salsa-pa-l-mundo.jpg"
+                                   },
+                                   {
+                                       "n":  "Tropical 100 Salsa",
+                                       "u":  "https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P9HnYjQ",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-tropical-100-salsa.jpg"
+                                   },
+                                   {
+                                       "n":  "Top Urbano",
+                                       "u":  "https://radio.dominiserver.com/proxy/topurbano?mp=/stream",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-top-urbano.jpg"
+                                   },
+                                   {
+                                       "n":  "Radio Cumbia Mix",
+                                       "u":  "https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-cumbia-mix.jpg"
+                                   },
+                                   {
+                                       "n":  "La salsa cubana",
+                                       "u":  "https://stream.zeno.fm/uf2r0d5ny39uv",
+                                       "logo":  ""
+                                   },
+                                   {
+                                       "n":  "La Mejor Ciudad de México",
+                                       "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/XERCFM_SC",
+                                       "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-la-mejor-ciudad-de-mexico.jpg"
+                                   }
+                               ],
+                    "Jazz":  [
+                                 {
+                                     "n":  "Radio Swiss Jazz",
+                                     "u":  "https://stream.srg-ssr.ch/srgssr/rsj/mp3/128",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-suiza-radio-swiss-jazz.jpg"
+                                 },
+                                 {
+                                     "n":  "Jazz Radio",
+                                     "u":  "https://jazzradio.ice.infomaniak.ch/jazzradio-high.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-int-francia-jazz-radio.jpg"
+                                 },
+                                 {
+                                     "n":  "FIP Jazz",
+                                     "u":  "https://stream.radiofrance.fr/fipjazz/fipjazz_hifi.m3u8?id=radiofrance",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fip-jazz.jpg"
+                                 },
+                                 {
+                                     "n":  "SmoothJazz.com",
+                                     "u":  "https://smoothjazz.cdnstream1.com/2585_128.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-smoothjazz-com.jpg"
+                                 },
+                                 {
+                                     "n":  "SmoothJazz Polonia",
+                                     "u":  "https://bcast.vigormultimedia.com:48888/sjcompl320mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-smoothjazz-polonia.jpg"
+                                 },
+                                 {
+                                     "n":  "Smooth Jazz Lounge",
+                                     "u":  "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
+                                     "logo":  ""
+                                 },
+                                 {
+                                     "n":  "Smooth Jazz Deluxe",
+                                     "u":  "https://cast1.torontocast.com:4490/;?type=http\u0026nocache=1745925758",
+                                     "logo":  ""
+                                 },
+                                 {
+                                     "n":  "Acid Jazz 100%",
+                                     "u":  "https://mpc1.mediacp.eu:8356/stream",
+                                     "logo":  ""
+                                 },
+                                 {
+                                     "n":  "JAZU Japanese Jazz",
+                                     "u":  "https://tunein-live-b.cdnstream1.com/3885_128.mp3?aw_0_1st.skey=1733919523\u0026lat=37.751\u0026lon=-97.822\u0026aw_0_1st.abtest=\u0026aw_0_1st.stationId=s321092\u0026aw_0_1st.premium=false\u0026source=TuneIn\u0026aw_0_req.gdpr=true\u0026aw_0_1st.platform=tunein\u0026aw_0_1st.genre_id=g11\u0026aw_0_1st.class=music\u0026aw_0_1st.ads_partner_alias=ce.Other\u0026aw_0_azn.planguage=en\u0026aw_0_1st.is_ondemand=false\u0026aw_0_1st.topicId=na\u0026aw_0_1st.affiliateIds=a38725%2ca40075\u0026aw_0_1st.bandId=16",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-jazu-japanese-jazz.jpg"
+                                 },
+                                 {
+                                     "n":  "Instrumental Jazz",
+                                     "u":  "https://jfm1.hostingradio.ru:14536/ijstream.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-instrumental-jazz.jpg"
+                                 },
+                                 {
+                                     "n":  "Jazz24",
+                                     "u":  "https://knkx-live-a.edge.audiocdn.com/6285_256k",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-jazz24.jpg"
+                                 },
+                                 {
+                                     "n":  "WWOZ Nueva Orleans",
+                                     "u":  "https://wwoz-sc.streamguys1.com/wwozhd2-hi",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wwoz-nueva-orleans.jpg"
+                                 },
+                                 {
+                                     "n":  "WBGO Jazz",
+                                     "u":  "https://ais-sa8.cdnstream1.com/3629_128.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wbgo-jazz.jpg"
+                                 },
+                                 {
+                                     "n":  "181.FM True Blues",
+                                     "u":  "https://listen.181fm.com/181-blues_128k.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-true-blues.jpg"
+                                 },
+                                 {
+                                     "n":  "A Mississippi Blues",
+                                     "u":  "https://cast1.torontocast.com:4450/;?type=http\u0026nocache=1745625391",
+                                     "logo":  ""
+                                 },
+                                 {
+                                     "n":  "Smooth FM Portugal",
+                                     "u":  "https://stream-icy.bauermedia.pt/smooth.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-smooth-fm-portugal.jpg"
+                                 },
+                                 {
+                                     "n":  "Bossa Jazz Brasil",
+                                     "u":  "https://centova5.transmissaodigital.com:20104/live",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-bossa-jazz-brasil.jpg"
+                                 }
+                             ],
+                    "Clásica":  [
+                                    {
+                                        "n":  "Classic FM",
+                                        "u":  "https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-fm.jpg"
+                                    },
+                                    {
+                                        "n":  "Classic FM Calm",
+                                        "u":  "https://media-ice.musicradio.com/ClassicFMCalmMP3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-fm-calm.jpg"
+                                    },
+                                    {
+                                        "n":  "Classic FM Movies",
+                                        "u":  "https://media-ice.musicradio.com/ClassicFMMoviesMP3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-fm-movies.jpg"
+                                    },
+                                    {
+                                        "n":  "Radio Classique",
+                                        "u":  "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-classique.jpg"
+                                    },
+                                    {
+                                        "n":  "France Musique",
+                                        "u":  "https://stream.radiofrance.fr/francemusique/francemusique.m3u8",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-france-musique.jpg"
+                                    },
+                                    {
+                                        "n":  "Radio Swiss Classic",
+                                        "u":  "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-swiss-classic.jpg"
+                                    },
+                                    {
+                                        "n":  "BR-Klassik",
+                                        "u":  "https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-br-klassik.jpg"
+                                    },
+                                    {
+                                        "n":  "Klassik Radio",
+                                        "u":  "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-klassik-radio.jpg"
+                                    },
+                                    {
+                                        "n":  "NDR Kultur",
+                                        "u":  "https://icecast.ndr.de/ndr/ndrkultur/live/mp3/128/stream.mp3?1728425224079\u0026aggregator=web",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-ndr-kultur.jpg"
+                                    },
+                                    {
+                                        "n":  "NPO Klassiek",
+                                        "u":  "https://icecast.omroep.nl/radio4-bb-mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-npo-klassiek.jpg"
+                                    },
+                                    {
+                                        "n":  "WALM 2",
+                                        "u":  "https://icecast.walmradio.com:8443/walm2",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-walm-2.jpg"
+                                    },
+                                    {
+                                        "n":  "KDFC Classical California",
+                                        "u":  "https://14923.live.streamtheworld.com/KDFCFMAAC96_SC",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kdfc-classical-california.jpg"
+                                    },
+                                    {
+                                        "n":  "KUSC Classical",
+                                        "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC96.aac",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kusc-classical.jpg"
+                                    },
+                                    {
+                                        "n":  "King FM Seattle",
+                                        "u":  "https://classicalking.streamguys1.com/king-fm-aac-128k",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-king-fm-seattle.jpg"
+                                    },
+                                    {
+                                        "n":  "CFMZ Classical FM",
+                                        "u":  "https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-cfmz-classical-fm.jpg"
+                                    },
+                                    {
+                                        "n":  "NRK Klassisk",
+                                        "u":  "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/klassisk",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nrk-klassisk.jpg"
+                                    },
+                                    {
+                                        "n":  "Venice Classic Radio",
+                                        "u":  "https://de2.streamingpulse.com/stream/vcr",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-venice-classic-radio.jpg"
+                                    },
+                                    {
+                                        "n":  "Otto\u0027s Classical",
+                                        "u":  "https://strm112.1.fm/classical_mobile_aac",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-otto-s-classical.jpg"
+                                    },
+                                    {
+                                        "n":  "Beethoven FM Chile",
+                                        "u":  "https://unlimited4-us.dps.live/beethovenfm/aac/icecast.audio",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-beethoven-fm-chile.jpg"
+                                    }
+                                ],
+                    "Country":  [
+                                    {
+                                        "n":  "181.FM Kickin\u0027 Country",
+                                        "u":  "https://listen.181fm.com/181-kickincountry_128k.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-kickin-country.jpg"
+                                    },
+                                    {
+                                        "n":  "181.FM 90\u0027s Country",
+                                        "u":  "https://listen.181fm.com/181-90scountry_128k.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-90-s-country.jpg"
+                                    },
+                                    {
+                                        "n":  "181.FM Real Country",
+                                        "u":  "https://listen.181fm.com/181-realcountry_128k.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-real-country.jpg"
+                                    },
+                                    {
+                                        "n":  "Outlaw Country Radio",
+                                        "u":  "https://r.bgp.rodeo/listen/outlaw/radio.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-outlaw-country-radio.jpg"
+                                    },
+                                    {
+                                        "n":  "Country Live New York",
+                                        "u":  "https://streaming.radiostreamlive.com/radiocountrylive_devices",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-country-live-new-york.jpg"
+                                    },
+                                    {
+                                        "n":  "Americas Country",
+                                        "u":  "https://ais-sa2.cdnstream1.com/1976_128.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-americas-country.jpg"
+                                    },
+                                    {
+                                        "n":  "HPR1 Classic Country",
+                                        "u":  "https://us2.maindigitalstream.com/ssl/7713",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hpr1-classic-country.jpg"
+                                    },
+                                    {
+                                        "n":  "Go Country",
+                                        "u":  "https://wr14-ice.stream.khz.se/wr14_mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-go-country.jpg"
+                                    },
+                                    {
+                                        "n":  "WSM Nashville",
+                                        "u":  "https://ais-sa8.cdnstream1.com/3666_96.aac",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wsm-nashville.jpg"
+                                    },
+                                    {
+                                        "n":  "Classic Country Legends",
+                                        "u":  "https://stream-178.surfernetwork.com/wf3w5y2rjdhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3ZjN3NXkycmpkaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJFM1FWVGQ4eVNmdXBlbWRuSllHa2pnIiwiaWF0IjoxNzg1MTczMjEzLCJleHAiOjE3ODUxNzMyNzN9.dPM3C02OEnU6dj4DHGiC4_0QK07CO86tjQlDOYWARj8",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-country-legends.jpg"
+                                    },
+                                    {
+                                        "n":  "Hotmix Country",
+                                        "u":  "https://streaming.hotmixradio.com/hotmix-country-hits-en-mp3?provider=radiobrowser",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-hotmix-country.jpg"
+                                    },
+                                    {
+                                        "n":  "American Roots Radio",
+                                        "u":  "https://stream.americanrootsradio.com:3035/stream",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-american-roots-radio.jpg"
+                                    },
+                                    {
+                                        "n":  "1.FM Absolute Country",
+                                        "u":  "https://strmreg.1.fm/acountry_mobile_mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-1-fm-absolute-country.jpg"
+                                    },
+                                    {
+                                        "n":  "99.9 Gator Country",
+                                        "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/WGNEAAC.aac",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-99-9-gator-country.jpg"
+                                    },
+                                    {
+                                        "n":  "Country Classics 96.5",
+                                        "u":  "https://a10.asurahosting.com:8560/radio.mp3",
+                                        "logo":  ""
+                                    }
+                                ],
+                    "Soul":  [
+                                 {
+                                     "n":  "JFSR Jazz Funk Soul",
+                                     "u":  "https://s2.radio.co/s22ae5a8a6/listen",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-jfsr-jazz-funk-soul.jpg"
+                                 },
+                                 {
+                                     "n":  "Radio Motown",
+                                     "u":  "https://broadcast.miami/proxy/motown?mp=/stream/;",
+                                     "logo":  ""
+                                 },
+                                 {
+                                     "n":  "Soul Radio Classic",
+                                     "u":  "https://listen.soulradio.uk/uk",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-soul-radio-classic.jpg"
+                                 },
+                                 {
+                                     "n":  "Funky Radio",
+                                     "u":  "https://funkyradio.streamingmedia.it/audio.aac",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-funky-radio.jpg"
+                                 },
+                                 {
+                                     "n":  "Funk the Planet",
+                                     "u":  "https://streaming.live365.com/a01484",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-funk-the-planet.jpg"
+                                 },
+                                 {
+                                     "n":  "WEFUNK",
+                                     "u":  "https://s-17.wefunkradio.com:8443/wefunk64.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-wefunk.jpg"
+                                 },
+                                 {
+                                     "n":  "Amsterdam Funk Channel",
+                                     "u":  "https://live.afc.fm/",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-amsterdam-funk-channel.jpg"
+                                 },
+                                 {
+                                     "n":  "Nostalgie Disco Fever",
+                                     "u":  "https://streaming.nrjaudio.fm/ou4swshtd2ko",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nostalgie-disco-fever.jpg"
+                                 },
+                                 {
+                                     "n":  "181.FM True R\u0026B",
+                                     "u":  "https://listen.181fm.com/181-rnb_128k.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-true-r-b.jpg"
+                                 },
+                                 {
+                                     "n":  "Swiss Groove",
+                                     "u":  "https://relay2.swissgroove.ch/;",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-swiss-groove.jpg"
+                                 },
+                                 {
+                                     "n":  "Soul Classics",
+                                     "u":  "https://wr08-ice.stream.khz.se/wr08_mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-soul-classics.jpg"
+                                 },
+                                 {
+                                     "n":  "70s 80s Disco Funk",
+                                     "u":  "https://discofunk.streamingmedia.it/usa",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-70s-80s-disco-funk.jpg"
+                                 },
+                                 {
+                                     "n":  "Classic Funk Only",
+                                     "u":  "https://my.streamingmedia.it/listen/discofunk/play",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-funk-only.jpg"
+                                 },
+                                 {
+                                     "n":  "Mi-Soul",
+                                     "u":  "https://listen-misoul.sharp-stream.com/462_mi_soul_128_mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-mi-soul.jpg"
+                                 },
+                                 {
+                                     "n":  "Solar Radio",
+                                     "u":  "https://listen-msmn.sharp-stream.com/solarlow.mp3",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-solar-radio.jpg"
+                                 },
+                                 {
+                                     "n":  "FIP Groove",
+                                     "u":  "https://stream.radiofrance.fr/fipgroove/fipgroove_hifi.m3u8?id=radiofrance",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-fip-groove.jpg"
+                                 },
+                                 {
+                                     "n":  "Disco Factory",
+                                     "u":  "https://s5.radio.co/s253044a7a/listen",
+                                     "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-disco-factory.jpg"
+                                 }
+                             ],
+                    "Navidad":  [
+                                    {
+                                        "n":  "Christmas Hits Radio",
+                                        "u":  "https://stream06.dotpoint.nl:8006/stream",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-christmas-hits-radio.jpg"
+                                    },
+                                    {
+                                        "n":  "Christmas Vinyl",
+                                        "u":  "https://icecast.walmradio.com:8443/christmas",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-christmas-vinyl.jpg"
+                                    },
+                                    {
+                                        "n":  "181.FM Christmas Classics",
+                                        "u":  "https://listen.181fm.com/181-xtraditional_128k.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-christmas-classics.jpg"
+                                    },
+                                    {
+                                        "n":  "181.FM Christmas Smooth Jazz",
+                                        "u":  "https://listen.181fm.com/181-xsmooth_128k.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-181-fm-christmas-smooth-jazz.jpg"
+                                    },
+                                    {
+                                        "n":  "Smooth Christmas",
+                                        "u":  "https://media-ice.musicradio.com/SmoothXmasMP3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-smooth-christmas.jpg"
+                                    },
+                                    {
+                                        "n":  "Magic Christmas",
+                                        "u":  "https://stream-mz.hellorayo.co.uk/magicchristmas.mp3?direct=true\u0026aw_0_1st.playerid=BMUK_Airable\u0026aw_0_1st.skey=6778249992",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-magic-christmas.jpg"
+                                    },
+                                    {
+                                        "n":  "Classic FM Christmas",
+                                        "u":  "https://media-ssl.musicradio.com/ClassicFMXmasMP3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-classic-fm-christmas.jpg"
+                                    },
+                                    {
+                                        "n":  "Sky Radio Christmas",
+                                        "u":  "https://29043.live.streamtheworld.com/SRGSTR08.mp3",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-sky-radio-christmas.jpg"
+                                    },
+                                    {
+                                        "n":  "Christmas FM Irlanda",
+                                        "u":  "https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esTrackblock097016\u0026aw_0_1st.playerid=esPlayer\u0026aw_0_1st.skey=1692448019",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-christmas-fm-irlanda.jpg"
+                                    },
+                                    {
+                                        "n":  "Christmas FM Carols",
+                                        "u":  "https://christmasfm.cdnstream1.com/2549_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132\u0026aw_0_1st.playerid=esPlayer\u0026aw_0_1st.skey=1692448390",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-christmas-fm-carols.jpg"
+                                    },
+                                    {
+                                        "n":  "Radio Regenbogen Christmas",
+                                        "u":  "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-regenbogen-christmas.jpg"
+                                    },
+                                    {
+                                        "n":  "Christmas Lounge",
+                                        "u":  "https://stupidpotato.com/christmas-lounge/live",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-christmas-lounge.jpg"
+                                    },
+                                    {
+                                        "n":  "Radio Bellissima Christmas",
+                                        "u":  "https://puma.streemlion.com:1340/stream",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-bellissima-christmas.jpg"
+                                    },
+                                    {
+                                        "n":  "Christmas Hits 1",
+                                        "u":  "https://hits1christmas-audiomediaradio.radioca.st/christmas",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-christmas-hits-1.jpg"
+                                    },
+                                    {
+                                        "n":  "Navidad Venezuela",
+                                        "u":  "https://stream.zeno.fm/vbvpvf6a6uvtv",
+                                        "logo":  ""
+                                    },
+                                    {
+                                        "n":  "Nuestra Navidad Caracas",
+                                        "u":  "https://stream.zeno.fm/drnmt6yzd4ttv",
+                                        "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-nuestra-navidad-caracas.jpg"
+                                    }
+                                ]
+                }
 }
