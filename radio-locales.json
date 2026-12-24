@@ -4898,7 +4898,7 @@
                                           },
                                           {
                                               "n":  "Radio Disney Uruguay",
-                                              "u":  "https://27383.live.streamtheworld.com/DISNEY_URY_MV.mp3",
+                                              "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_URY_MV.mp3",
                                               "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-disney-uruguay.jpg"
                                           },
                                           {
@@ -5073,7 +5073,7 @@
                                            },
                                            {
                                                "n":  "Radio Nova Bulgaria",
-                                               "u":  "https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac",
+                                               "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_NOVAAAC_H.aac",
                                                "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-radio-nova-bulgaria.jpg"
                                            },
                                            {
@@ -6246,7 +6246,7 @@
                                     },
                                     {
                                         "n":  "KDFC Classical California",
-                                        "u":  "https://14923.live.streamtheworld.com/KDFCFMAAC96_SC",
+                                        "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/KDFCFMAAC96_SC",
                                         "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-kdfc-classical-california.jpg"
                                     },
                                     {
@@ -6487,7 +6487,7 @@
                                     },
                                     {
                                         "n":  "Sky Radio Christmas",
-                                        "u":  "https://29043.live.streamtheworld.com/SRGSTR08.mp3",
+                                        "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
                                         "logo":  "https://enlacesmil.com/eneldiadehoy/img/ico/radio-sky-radio-christmas.jpg"
                                     },
                                     {
