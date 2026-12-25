@@ -1165,7 +1165,7 @@
                                          },
                                          {
                                              "n":  "Lancelot Radio",
-                                             "u":  "https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8",
+                                             "u":  "https://live.lancelot.tv/directo/lancelot.radio/index.m3u8",
                                              "logo":  "https://graph.facebook.com/RadioLancelot/picture?width=200\u0026height=200"
                                          },
                                          {
@@ -1215,7 +1215,7 @@
                                          },
                                          {
                                              "n":  "Radio Marca Lanzarote",
-                                             "u":  "https://5c0956165db0b.streamlock.net/radio/marca.stream_aac/playlist.m3u8",
+                                             "u":  "https://live.lancelot.tv/directo/radio.marca/index.m3u8",
                                              "logo":  "https://graph.facebook.com/RadioMarcaLanzarote/picture?width=200\u0026height=200"
                                          },
                                          {
@@ -3049,7 +3049,7 @@
                                                      },
                                                      {
                                                          "n":  "Torrevieja Radio",
-                                                         "u":  "https://sonicpanel.globalstream.pro:10973/;",
+                                                         "u":  "https://eu1.lhdserver.es:3031/stream",
                                                          "logo":  "https://graph.facebook.com/TorreviejaRadio107.1/picture?width=200\u0026height=200"
                                                      },
                                                      {
@@ -5471,7 +5471,7 @@
                                          },
                                          {
                                              "n":  "Kiss FM São Paulo",
-                                             "u":  "https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac",
+                                             "u":  "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM_ADP.aac",
                                              "logo":  ""
                                          },
                                          {
