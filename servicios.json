@@ -1,1 +1,1 @@
-{"cambios":[]}
+{"cambios":[{"de":"https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA?lastNObservations=2&format=csvdata","a":"https://enlacesmil-datos.github.io/bce-euribor.csv"},{"de":"https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata","a":"https://enlacesmil-datos.github.io/bce-deposito.csv"},{"de":"https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=1&format=csvdata","a":"https://enlacesmil-datos.github.io/bce-principal.csv"}]}
