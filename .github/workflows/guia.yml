@@ -1,0 +1,80 @@
+# TV guide (tele.json) and Euribor/ECB rates (bce-*.csv) for the app and the web, without depending on the PC.
+# Needs guia-tele.ps1 and guia-bce.ps1 in this same folder. If a source fails, the published file is left as it is.
+name: Guia de TV y euribor
+
+on:
+  schedule:
+    - cron: '23 23 * * *'
+    - cron: '23 3 * * *'
+    - cron: '53 8 * * *'
+    - cron: '23 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guia
+  cancel-in-progress: false
+
+jobs:
+  guia:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - name: Hora de Madrid
+        shell: powershell
+        run: |
+          tzutil /s "Romance Standard Time"
+          git config --global core.autocrlf false
+
+      - uses: actions/checkout@v4
+
+      - name: Euribor
+        continue-on-error: true
+        shell: powershell
+        run: |
+          $web = Join-Path $env:RUNNER_TEMP 'w\web'
+          $datos = Join-Path $web 'eneldiadehoy'
+          New-Item -ItemType Directory -Force $datos | Out-Null
+          Copy-Item bce-*.csv, tele.json $datos
+          & .\.github\workflows\guia-bce.ps1 -Web $web
+          Copy-Item (Join-Path $datos 'bce-*.csv') . -Force
+
+      - name: Guia de TV
+        continue-on-error: true
+        shell: powershell
+        run: |
+          $web = Join-Path $env:RUNNER_TEMP 'w\web'
+          $datos = Join-Path $web 'eneldiadehoy'
+          $cache = Join-Path $env:RUNNER_TEMP 'w\cache-epg'
+          New-Item -ItemType Directory -Force $datos, $cache | Out-Null
+          Copy-Item tele.json $datos -Force
+          [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
+          $ProgressPreference = 'SilentlyContinue'
+          $xml = Join-Path $cache 'spain.xml'
+          foreach ($vez in 1..3) {
+            try { Invoke-WebRequest -UseBasicParsing 'https://www.open-epg.com/files/spain.xml' -OutFile $xml -TimeoutSec 180 -UserAgent 'enlacesmil-datos/1.0'; break }
+            catch { Write-Output "Open-EPG ($vez): $($_.Exception.Message)"; if ($vez -eq 3) { throw }; Start-Sleep 60 }
+          }
+          $t = [IO.File]::ReadAllText($xml)
+          if (-not $t.TrimEnd().EndsWith('</tv>') -or -not $t.Contains('<programme start="' + (Get-Date -Format 'yyyyMMdd'))) { throw 'La guia viene incompleta: se queda la que hay' }
+          & .\.github\workflows\guia-tele.ps1 -Web $web -SoloTele
+          $n = [IO.File]::ReadAllText((Join-Path $datos 'tele.json')) | ConvertFrom-Json
+          if (@($n.canales).Count -lt 30) { throw 'Faltan canales: se queda la que hay' }
+          Copy-Item (Join-Path $datos 'tele.json') tele.json -Force
+
+      - name: Publicar
+        shell: bash
+        run: |
+          git config user.name "enlacesmil-datos"
+          git config user.email "enlacesmil-datos@users.noreply.github.com"
+          git add tele.json bce-euribor.csv bce-deposito.csv bce-principal.csv
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -m "Guia de TV y euribor $(date +'%F %H:%M')"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            sleep 5
+            git pull --rebase -X theirs origin main || git rebase --abort
+          done
+          exit 1
